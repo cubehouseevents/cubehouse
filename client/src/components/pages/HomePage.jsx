@@ -7,7 +7,7 @@ const HomePage = () => {
         Platform to host and join your events.
       </h1>
       <p>
-        a platform where vendors can host their events, users can join interesting and amazing activites, track your events, join communities, socialize with your likemates.
+        A platform where vendors can host their events, users can join interesting and amazing activites, track your events, join communities, socialize with your likemates.
       </p>
     </div>
   )
